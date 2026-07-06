@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ProSys Technology</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Tahoma,Arial,sans-serif;
+    background:#5A3B96;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.card{
+    background:#fff;
+    width:360px;
+    border-radius:20px;
+    text-align:center;
+    padding:30px;
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+.logo{
+    width:160px;
+    margin-bottom:15px;
+}
+
+h2{
+    color:#5A3B96;
+    margin:10px 0;
+}
+
+p{
+    color:#666;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:block;
+    text-decoration:none;
+    color:#fff;
+    padding:15px;
+    margin:12px 0;
+    border-radius:10px;
+    font-size:18px;
+    transition:.3s;
+}
+
+.call{
+    background:#5A3B96;
+}
+
+.whatsapp{
+    background:#25D366;
+}
+
+.website{
+    background:#0066CC;
+}
+
+.email{
+    background:#FF6A00;
+}
+
+.btn:hover{
+    transform:scale(1.03);
+}
+</style>
+
+</head>
+<body>
+
+<div class="card">
+
+<img src="logo.png" class="logo">
+
+<h2>ProSys Technology</h2>
+
+<p>ERP Solutions & Digital Transformation</p>
+
+<a class="btn call" href="tel:+966530441948">
+📞 اتصال
+</a>
+
+<a class="btn whatsapp" href="https://wa.me/966530441948">
+💬 واتساب
+</a>
+
+<a class="btn website" href="https://www.prosys-sa.com">
+🌐 الموقع الإلكتروني
+</a>
+
+<a class="btn email" href="mailto:sales@prosys-sa.com">
+✉️ البريد الإلكتروني
+</a>
+
+</div>
+
+</body>
+</html>
